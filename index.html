@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09090D">
+<meta name="application-name" content="FLEXER">
+<meta name="format-detection" content="telephone=no">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="FLEXER creates modern websites, web apps, Telegram and WhatsApp bots, API integrations and automation. Explore selected projects and get in touch about your next digital idea.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FLEXER — Websites, Apps & Digital Automation">
+<meta property="og:description" content="Modern websites, applications, bots and digital experiences. Built with purpose. Made to stand out.">
+<meta property="og:site_name" content="FLEXER">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FLEXER — Digital Experiences & Development">
+<meta name="twitter:description" content="Websites, applications, bots and digital solutions built with purpose.">
+<title>FLEXER® — Websites, Apps, Bots & Digital Solutions</title>
+<meta name="author" content="FLEXER">
+<meta name="keywords" content="FLEXER, website development, web applications, Telegram bots, WhatsApp bots, API integration, automation, digital development">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2309090D'/%3E%3Cpath d='M28 20h49v14H44v13h29v13H44v21H28z' fill='%23B78CFF'/%3E%3Ccircle cx='77' cy='78' r='7' fill='%23D4FF65'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#16B8FF;--deep:#0877D1;--lav:#10243A;--ink:#F4F8FF;--muted:#9AAEC4;--bg:#050A14;--soft:#081321;--line:rgba(85,170,225,.22);--shadow:0 22px 65px rgba(0,145,255,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif}button,input,textarea,select{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}
+.loader{position:fixed;inset:0;background:#fff;z-index:9999;display:grid;place-items:center;transition:.6s}.loader.hide{opacity:0;pointer-events:none}.loader-mark{font:800 32px "Space Grotesk";letter-spacing:5px;color:var(--purple);animation:pulse 1s infinite alternate}@keyframes pulse{to{opacity:.35;transform:scale(.96)}}
+nav{height:78px;position:sticky;top:0;z-index:100;background:rgba(255,255,255,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(124,58,237,.09);display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,22px)}
+.logo{font:800 25px "Space Grotesk";letter-spacing:2px}.logo span{color:var(--purple)}.navlinks{display:flex;align-items:center;gap:28px}.navlinks a{font-size:13px;font-weight:700;color:#625b76;transition:.25s}.navlinks a:hover,.navlinks a.active{color:var(--purple)}.nav-cta,.btn{border:0;color:#fff;background:linear-gradient(115deg,#5b21b6,#4b168c 55%,#4c1d95);box-shadow:0 9px 24px rgba(124,58,237,.25);border-radius:14px;padding:13px 20px;font-weight:800;letter-spacing:.2px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}.nav-cta:before,.btn:before{content:"";position:absolute;top:-50%;left:-70%;width:45%;height:200%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:rotate(22deg);transition:left .65s}.nav-cta:hover:before,.btn:hover:before{left:140%}.nav-cta:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 15px 32px rgba(124,58,237,.34)}.btn-outline{background:#fff;color:var(--purple);border:1px solid #cbb8df;box-shadow:0 8px 24px rgba(76,29,149,.07)}.menu{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px;color:var(--purple);font-size:20px}
+.page{display:none;min-height:calc(100vh - 78px);animation:fade .35s ease}.page.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.container{width:min(1120px,90%);margin:auto}.hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 35%,#f0eaff 0,transparent 36%),radial-gradient(ellipse at 10% 90%,#f7f2ff 0,transparent 35%),#fff}.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(124,58,237,.12);border-radius:50%;width:460px;height:460px;right:-130px;top:80px;animation:orbit 22s linear infinite}.hero:after{width:330px;height:330px;right:-65px;top:145px;animation-direction:reverse;border-style:dashed}@keyframes orbit{to{transform:rotate(360deg)}}
+.hero-content{position:relative;z-index:2;max-width:760px;padding:90px 0}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border-radius:30px;background:#f4f0f8;color:var(--deep);font-size:11px;font-weight:800;letter-spacing:1.7px;border:1px solid #e7dcff}.dot{width:7px;height:7px;border-radius:50%;background:#5b21b6;box-shadow:0 0 0 5px #e5d9f0}.hero h1{font:700 clamp(48px,8vw,92px)/.99 "Space Grotesk";letter-spacing:-5px;margin:27px 0 18px}.hero h1 span{display:block;color:var(--purple)}.hero p{max-width:620px;font-size:17px;line-height:1.85;color:var(--muted)}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.hero-note{margin-top:46px;font-size:11px;color:#9b94aa;letter-spacing:2px;font-weight:700}
+.section{padding:100px 0}.section.soft{background:var(--soft)}.section-head{text-align:center;max-width:680px;margin:0 auto 48px}.kicker{color:var(--purple);font-size:11px;font-weight:800;letter-spacing:2.5px}.section h2,.page-title{font:700 clamp(34px,5vw,54px)/1.1 "Space Grotesk";letter-spacing:-2px;margin:12px 0}.section-head p,.lead{color:var(--muted);line-height:1.8}.info-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.info-card,.service-card,.social-card,.feature-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 8px 30px rgba(65,36,112,.04);transition:.3s}.info-card:hover,.service-card:hover,.social-card:hover,.feature-card:hover{transform:translateY(-7px);border-color:#bda4d6;box-shadow:var(--shadow)}.info-icon{width:43px;height:43px;border-radius:14px;background:linear-gradient(145deg,#f2ebff,#e5d8ff);display:grid;place-items:center;color:var(--purple);font-size:19px;margin-bottom:20px}.info-card small{display:block;color:#9991aa;font-size:10px;font-weight:800;letter-spacing:1.4px;margin-bottom:8px}.info-card strong{font:700 15px "Space Grotesk";overflow-wrap:anywhere}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service-card{padding:27px;min-height:190px}.service-card .info-icon{margin-bottom:18px}.service-card h3{font:700 18px "Space Grotesk";margin:0 0 9px}.service-card p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+.social-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:780px;margin:auto}.social-card{padding:30px;display:flex;align-items:center;gap:20px}.social-symbol{width:58px;height:58px;border-radius:18px;background:linear-gradient(145deg,#8b6bb4,#4b168c);color:#fff;display:grid;place-items:center;font-size:24px;box-shadow:0 10px 24px #4b168c38}.social-card h3{font:700 18px "Space Grotesk";margin:0 0 5px}.social-card p{margin:0;color:var(--muted);font-size:12px}.social-card .arrow{margin-left:auto;color:var(--purple);font-size:22px}
+.page-hero{padding:90px 0 50px;background:radial-gradient(ellipse at 85% 15%,#f1eaff,transparent 38%),var(--soft);text-align:center}.page-hero .lead{max-width:650px;margin:16px auto}.content-area{padding:65px 0 100px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px}.feature-card h3{font:700 20px "Space Grotesk"}.feature-card p{color:var(--muted);line-height:1.8}
+.contact-panel{max-width:760px;margin:auto;background:#fff;border:1px solid var(--line);padding:34px;border-radius:25px;box-shadow:var(--shadow)}.contact-panel h3{font:700 24px "Space Grotesk";margin-top:0}.field{display:grid;gap:8px;margin:15px 0}.field label{font-size:12px;font-weight:800;color:#655b78}.field input,.field textarea,.field select{width:100%;border:1px solid #e8e1f3;background:#fdfcff;border-radius:12px;padding:14px;outline:none;color:var(--ink)}.field input:focus,.field textarea:focus,.field select:focus{border-color:#8b6bb4;box-shadow:0 0 0 4px #eee7f7}.field textarea{min-height:120px;resize:vertical}
+footer{padding:32px 5vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#928aa1;font-size:12px}footer b{color:var(--purple);letter-spacing:2px}
+.admin-wrap{background:#f8f6fc;min-height:calc(100vh - 78px);padding:45px 0}.admin-login,.admin-box{max-width:520px;margin:35px auto;background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow)}.admin-login h2,.admin-box h2{font:700 27px "Space Grotesk"}.admin-login p{color:var(--muted);font-size:13px;line-height:1.7}.admin-panel{max-width:1050px;margin:auto;display:none}.admin-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:22px}.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tab{border:1px solid var(--line);background:#fff;color:#655b78;border-radius:11px;padding:10px 14px;font-weight:700;font-size:12px}.tab.active{background:var(--purple);color:white;border-color:var(--purple)}.admin-content{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:var(--shadow)}.admin-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.admin-list{display:grid;gap:10px;margin-top:18px}.admin-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px;border:1px solid var(--line);border-radius:13px}.admin-item small{display:block;color:var(--muted);overflow-wrap:anywhere}.mini-btn{border:1px solid #e3d9f5;background:#f7f2ff;color:var(--deep);border-radius:9px;padding:8px 10px;font-size:11px;font-weight:800}.danger{color:#b4234d;background:#fff2f5;border-color:#ffd4df}.notice{font-size:12px;color:#8b83a0;line-height:1.6;margin-top:12px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:#24143d;color:#fff;padding:13px 18px;border-radius:12px;z-index:300;transition:.3s;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.info-grid{grid-template-columns:repeat(3,1fr)}.navlinks{gap:15px}.service-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 6%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:13px 0}.nav-cta{margin-top:8px}.hero{min-height:610px}.hero-content{padding:75px 0}.hero h1{letter-spacing:-3px}.hero p{font-size:15px}.section{padding:75px 0}.info-grid{grid-template-columns:repeat(2,1fr)}.service-grid{grid-template-columns:1fr}.social-grid,.two-col{grid-template-columns:1fr}.social-card{padding:22px}.admin-row{grid-template-columns:1fr}.contact-panel{padding:22px}footer{justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* FLEXER signature theme: midnight, electric blue and platinum */
+body{background:var(--bg);color:var(--ink)}
+::selection{background:#0877D1;color:#fff}
+nav{background:rgba(5,10,20,.86);border-bottom:1px solid rgba(22,184,255,.22);box-shadow:0 10px 35px rgba(0,0,0,.22)}
+.logo{color:#F7FBFF}.logo span:first-child{color:#16B8FF!important}.logo span:last-child{color:#F7FBFF!important}
+.navlinks a{color:#B6C6D8}.navlinks a:hover,.navlinks a.active{color:#27C4FF}
+.nav-cta,.btn{background:linear-gradient(115deg,#0877D1,#12B9F5 58%,#0757B5);color:#fff;box-shadow:0 9px 28px rgba(0,153,255,.25);border:1px solid rgba(104,210,255,.34)}
+.nav-cta:hover,.btn:hover{box-shadow:0 16px 38px rgba(0,153,255,.36)}
+.btn-outline{background:rgba(11,25,42,.72);color:#DCEEFF;border:1px solid rgba(91,184,239,.42);box-shadow:inset 0 1px rgba(255,255,255,.04)}
+.btn-share{background:rgba(8,19,33,.72);border:1px solid rgba(22,184,255,.38);color:#9EDFFF}
+.menu{background:#0A1727;border-color:var(--line);color:#25BDFF}
+.hero{background:radial-gradient(ellipse at 82% 32%,rgba(0,143,255,.22),transparent 39%),radial-gradient(ellipse at 8% 92%,rgba(0,91,180,.17),transparent 34%),linear-gradient(135deg,#050A14,#071321 60%,#050A14)}
+.hero:before,.hero:after{border-color:rgba(22,184,255,.2)}
+.eyebrow{background:rgba(11,35,57,.82);color:#9EDFFF;border:1px solid rgba(22,184,255,.36)}
+.dot{background:#16B8FF;box-shadow:0 0 0 5px rgba(22,184,255,.14),0 0 18px #16B8FF}
+.hero h1 span,.section-head h2 span{color:#21BFFF!important;text-shadow:0 0 35px rgba(22,184,255,.15)}
+.hero p,.section-head p,.lead,.feature-card p,.service-card p{color:#A5B7CA}
+.hero-note{color:#7893AE}
+.section.soft,.page-hero,.admin-wrap{background:linear-gradient(180deg,#081321,#060E19)}
+.kicker{color:#26BFFF}
+.section-head h2,.page-title,.section h2{color:#F3F8FF}
+.info-card,.service-card,.social-card,.feature-card,.contact-panel,.admin-login,.admin-box,.admin-content{background:linear-gradient(145deg,rgba(15,31,49,.96),rgba(7,17,29,.98));border:1px solid rgba(93,174,223,.23);box-shadow:0 14px 36px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.035)}
+.info-card:hover,.service-card:hover,.social-card:hover,.feature-card:hover{border-color:rgba(22,184,255,.65);box-shadow:0 20px 48px rgba(0,132,220,.16);transform:translateY(-6px)}
+.info-icon{background:linear-gradient(145deg,rgba(22,184,255,.2),rgba(7,91,163,.22));color:#27C2FF;border:1px solid rgba(22,184,255,.16)}
+.info-card small{color:#81A0BB}.info-card strong,.service-card h3,.feature-card h3,.social-card h3{color:#F1F7FF}
+.social-symbol{background:linear-gradient(145deg,#12B9F5,#0757B5);box-shadow:0 10px 28px rgba(0,153,255,.22)}
+.social-card .arrow{color:#25BFFF}
+.page-hero{background:radial-gradient(ellipse at 85% 15%,rgba(0,143,255,.17),transparent 40%),#081321}
+.contact-panel{background:linear-gradient(145deg,#0D2033,#081321)}
+.field label{color:#B8CDE0}.field input,.field textarea,.field select{background:#071321;border:1px solid rgba(106,173,218,.27);color:#F3F8FF}
+.field input::placeholder,.field textarea::placeholder{color:#7189A1}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:#16B8FF;box-shadow:0 0 0 4px rgba(22,184,255,.12)}
+footer{background:#030811;border-top:1px solid rgba(22,184,255,.25);color:#8DA5BC}footer b{color:#27BFFF}
+.admin-wrap{background:#071321}.admin-login p,.admin-login h2,.admin-box h2{color:#F1F7FF}
+.tab{background:#0A1929;border-color:var(--line);color:#AFC3D7}.tab.active{background:#0877D1;color:#fff;border-color:#16B8FF}
+.admin-item{border-color:var(--line);background:rgba(4,13,23,.45)}.admin-item b{color:#EDF7FF}.mini-btn{background:#0D2A42;color:#8DDAFF;border-color:rgba(22,184,255,.28)}
+.mini-btn.danger{background:#351923;color:#FFB6C3;border-color:#713344}
+.notice{color:#8FA8C0}.toast{background:#0C2941;border:1px solid rgba(22,184,255,.3)}
+.page{background:#050A14}.page-title span[style],h1 span[style]{color:#20BFFF!important}
+:focus-visible{outline:2px solid #36C7FF;outline-offset:3px}
+@media(max-width:650px){.navlinks{background:#071321;border-bottom:1px solid var(--line)}.hero h1{letter-spacing:-2px}.hero-actions .btn{width:100%;justify-content:center}.info-grid{gap:10px}.info-card{padding:17px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* FLEXER 2026 — premium graphite / violet / acid-lime identity */
+:root{--purple:#B78CFF;--deep:#8B5CF6;--lav:#241A35;--ink:#F7F5FC;--muted:#AAA4B8;--bg:#09090D;--soft:#101016;--line:rgba(183,140,255,.18);--shadow:0 24px 70px rgba(0,0,0,.42)}
+body{background:#09090D;color:#F7F5FC}
+::selection{background:#B78CFF;color:#09090D}
+.loader{background:#09090D}.loader-mark{color:#D4FF65;text-shadow:0 0 28px rgba(212,255,101,.25)}
+nav{height:76px;background:rgba(9,9,13,.84);border-bottom:1px solid rgba(183,140,255,.15);box-shadow:0 12px 40px rgba(0,0,0,.22)}
+.logo{letter-spacing:2.6px}.logo span:first-child{color:#B78CFF!important}.logo span:last-child{color:#D4FF65!important}
+.navlinks a{color:#B9B3C5}.navlinks a:hover,.navlinks a.active{color:#D4FF65}
+.nav-cta,.btn{background:linear-gradient(115deg,#A779F4,#7545D6 58%,#5930B4);border:1px solid rgba(205,177,255,.26);border-radius:13px;box-shadow:0 10px 28px rgba(139,92,246,.2);color:#fff}
+.nav-cta:hover,.btn:hover{box-shadow:0 16px 38px rgba(139,92,246,.32)}
+.btn-outline,.btn-share{background:rgba(255,255,255,.035);color:#E8DDFB;border:1px solid rgba(183,140,255,.3);box-shadow:none}
+.btn-outline:hover,.btn-share:hover{background:rgba(183,140,255,.1)}
+.menu{background:#14121A;color:#D4FF65;border-color:var(--line)}
+.hero{min-height:700px;background:radial-gradient(ellipse at 82% 34%,rgba(142,91,225,.2),transparent 37%),radial-gradient(ellipse at 12% 92%,rgba(212,255,101,.065),transparent 31%),linear-gradient(135deg,#09090D,#111018 58%,#09090D)}
+.hero:before,.hero:after{border-color:rgba(183,140,255,.19)}
+.hero:before{width:520px;height:520px;right:-150px;top:65px}.hero:after{border-color:rgba(212,255,101,.18)}
+.eyebrow{background:rgba(183,140,255,.08);color:#D8C4FF;border:1px solid rgba(183,140,255,.25)}
+.dot{background:#D4FF65;box-shadow:0 0 0 5px rgba(212,255,101,.12),0 0 18px rgba(212,255,101,.6)}
+.hero h1 span,.section-head h2 span{color:#B78CFF!important;text-shadow:0 0 38px rgba(183,140,255,.22)}
+.hero h2{color:#D4FF65}.hero p,.section-head p,.lead,.feature-card p,.service-card p{color:#AAA4B8}
+.hero-note{color:#777184}.kicker{color:#D4FF65}
+.section{padding:104px 0}.section.soft,.page-hero,.admin-wrap{background:linear-gradient(180deg,#111018,#0D0C12)}
+.section-head h2,.page-title,.section h2{color:#F7F5FC}
+.info-card,.service-card,.social-card,.feature-card,.contact-panel,.admin-login,.admin-box,.admin-content{background:linear-gradient(145deg,rgba(26,23,34,.96),rgba(16,15,21,.98));border:1px solid rgba(183,140,255,.16);box-shadow:0 16px 42px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.035);border-radius:21px}
+.info-card:hover,.service-card:hover,.social-card:hover,.feature-card:hover{border-color:rgba(212,255,101,.46);box-shadow:0 22px 50px rgba(0,0,0,.34),0 0 28px rgba(183,140,255,.08);transform:translateY(-6px)}
+.info-icon{background:linear-gradient(145deg,rgba(183,140,255,.18),rgba(139,92,246,.09));color:#D1B6FF;border:1px solid rgba(183,140,255,.17)}
+.info-card small{color:#8D879B}.info-card strong,.service-card h3,.feature-card h3,.social-card h3{color:#F5F0FC}
+.social-symbol{background:linear-gradient(145deg,#B78CFF,#7041C9);box-shadow:0 10px 28px rgba(139,92,246,.2)}.social-card .arrow{color:#D4FF65}
+.page-hero{background:radial-gradient(ellipse at 85% 15%,rgba(183,140,255,.13),transparent 40%),#111018}
+.contact-panel{background:linear-gradient(145deg,#1A1722,#100F15)}
+.field label{color:#C9C1D5}.field input,.field textarea,.field select{background:#0D0C12;border:1px solid rgba(183,140,255,.2);color:#F7F5FC}
+.field input::placeholder,.field textarea::placeholder{color:#777184}.field input:focus,.field textarea:focus,.field select:focus{border-color:#B78CFF;box-shadow:0 0 0 4px rgba(183,140,255,.1)}
+footer{background:#07070A;border-top:1px solid rgba(183,140,255,.16);color:#898395}footer b{color:#D4FF65}
+.admin-wrap{background:#0D0C12}.admin-login p,.admin-login h2,.admin-box h2{color:#F5F0FC}.tab{background:#15131B;border-color:var(--line);color:#B9B3C5}.tab.active{background:#7545D6;color:white;border-color:#B78CFF}.admin-item{border-color:var(--line);background:rgba(7,7,10,.4)}.admin-item b{color:#F5F0FC}.mini-btn{background:#241B32;color:#D9C5FF;border-color:rgba(183,140,255,.24)}.mini-btn.danger{background:#321922;color:#FFB6C3;border-color:#713344}.notice{color:#938BA0}.toast{background:#20192A;border:1px solid rgba(183,140,255,.28)}
+.page{background:#09090D}.page-title span[style],h1 span[style]{color:#B78CFF!important}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:920px;margin:auto}.project-card{overflow:hidden;border-radius:22px;border:1px solid rgba(183,140,255,.17);background:linear-gradient(145deg,#1A1722,#100F15);transition:.3s}.project-card:hover{transform:translateY(-6px);border-color:rgba(212,255,101,.4);box-shadow:0 22px 48px rgba(0,0,0,.32)}.project-art{height:205px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.project-art:before,.project-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.17);border-radius:50%;width:240px;height:240px}.project-art:after{width:160px;height:160px;border-style:dashed}.art-music{background:radial-gradient(circle at 50% 50%,rgba(183,140,255,.4),transparent 45%),linear-gradient(135deg,#211633,#0D0C14)}.art-numbers{background:radial-gradient(circle at 50% 50%,rgba(212,255,101,.2),transparent 45%),linear-gradient(135deg,#172017,#0D0C14)}.project-mark{font:700 52px 'Space Grotesk';letter-spacing:-4px;color:#F8F3FF;z-index:1;text-shadow:0 8px 30px rgba(0,0,0,.4)}.project-tag{position:absolute;top:16px;left:16px;font-size:9px;letter-spacing:1.4px;font-weight:800;color:#D4FF65;background:rgba(8,8,10,.58);border:1px solid rgba(212,255,101,.24);padding:8px 10px;border-radius:30px}.project-copy{padding:24px}.project-copy h3{font:700 23px 'Space Grotesk';margin:8px 0;color:#F7F5FC}.project-copy p{color:#AAA4B8;font-size:14px;line-height:1.75}.project-type{display:inline-block;margin-top:7px;color:#D4FF65;font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}
+:focus-visible{outline:2px solid #D4FF65;outline-offset:3px}details summary{cursor:pointer;color:#F7F5FC}details[open] summary{color:#D4FF65}
+@media(max-width:900px){.info-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){nav{height:68px}.navlinks{top:68px;background:#0D0C12;border-bottom:1px solid var(--line)}.hero{min-height:650px}.hero-content{padding:72px 0}.hero h1{letter-spacing:-2px}.hero-actions .btn{width:100%;justify-content:center}.section{padding:76px 0}.info-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.info-card{padding:17px}.service-grid,.social-grid,.two-col,.project-grid{grid-template-columns:1fr}.project-art{height:180px}.contact-panel{padding:22px}footer{justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* FINAL DESIGN SYSTEM — FLEXER / graphite, violet and acid-lime */
+:root{color-scheme:dark;--purple:#B78CFF;--deep:#8052D6;--lav:#211A2D;--ink:#F7F5FC;--muted:#AAA4B8;--bg:#09090D;--soft:#111018;--line:rgba(183,140,255,.18);--shadow:0 22px 65px rgba(0,0,0,.38)}
+html{scroll-padding-top:90px}body{background:#09090D;color:#F7F5FC;overflow-x:hidden}::selection{background:#D4FF65;color:#09090D}
+.skip-link{position:fixed;left:14px;top:-60px;z-index:10000;padding:12px 16px;background:#D4FF65;color:#09090D;border-radius:10px;font-weight:800}.skip-link:focus{top:12px}
+.loader{background:#09090D}.loader-mark{color:#D4FF65;text-shadow:0 0 28px rgba(212,255,101,.25)}
+nav{height:76px;background:rgba(9,9,13,.9);border-bottom:1px solid var(--line);box-shadow:0 12px 38px rgba(0,0,0,.25)}.logo{color:#F7F5FC;letter-spacing:2.6px}.logo span:first-child{color:#B78CFF!important}.logo span:last-child{color:#D4FF65!important}
+.navlinks a{color:#B9B3C5}.navlinks a:hover,.navlinks a.active{color:#D4FF65}.nav-cta,.btn{background:linear-gradient(115deg,#A779F4,#7545D6 58%,#5930B4);border:1px solid rgba(205,177,255,.25);border-radius:13px;box-shadow:0 10px 28px rgba(139,92,246,.2);color:#fff}.nav-cta:hover,.btn:hover{box-shadow:0 16px 38px rgba(139,92,246,.32)}.btn-outline,.btn-share{background:rgba(255,255,255,.035);color:#E8DDFB;border:1px solid rgba(183,140,255,.3);box-shadow:none}.menu{background:#14121A;color:#D4FF65;border-color:var(--line)}
+.hero{min-height:700px;background:radial-gradient(ellipse at 82% 34%,rgba(142,91,225,.2),transparent 37%),radial-gradient(ellipse at 12% 92%,rgba(212,255,101,.065),transparent 31%),linear-gradient(135deg,#09090D,#111018 58%,#09090D)}.hero:before,.hero:after{border-color:rgba(183,140,255,.19)}.hero:before{width:520px;height:520px;right:-150px;top:65px}.hero:after{border-color:rgba(212,255,101,.18)}.eyebrow{background:rgba(183,140,255,.08);color:#D8C4FF;border:1px solid rgba(183,140,255,.25)}.dot{background:#D4FF65;box-shadow:0 0 0 5px rgba(212,255,101,.12),0 0 18px rgba(212,255,101,.6)}.hero h1 span,.section-head h2 span{color:#B78CFF!important;text-shadow:0 0 38px rgba(183,140,255,.22)}.hero p,.section-head p,.lead,.feature-card p,.service-card p{color:#AAA4B8}.hero-note{color:#8D879B}.kicker{color:#D4FF65}
+.section{padding:100px 0}.section.soft,.page-hero,.admin-wrap{background:linear-gradient(180deg,#111018,#0D0C12)}.section-head h2,.page-title,.section h2{color:#F7F5FC}.info-card,.service-card,.social-card,.feature-card,.contact-panel,.admin-login,.admin-box,.admin-content{background:linear-gradient(145deg,rgba(26,23,34,.97),rgba(16,15,21,.99));border:1px solid rgba(183,140,255,.16);box-shadow:0 16px 42px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.035);border-radius:21px}.info-card:hover,.service-card:hover,.social-card:hover,.feature-card:hover{border-color:rgba(212,255,101,.46);box-shadow:0 22px 50px rgba(0,0,0,.34),0 0 28px rgba(183,140,255,.08);transform:translateY(-5px)}.info-icon{background:linear-gradient(145deg,rgba(183,140,255,.18),rgba(139,92,246,.09));color:#D1B6FF;border:1px solid rgba(183,140,255,.17)}.info-card small{color:#AAA4B8}.info-card strong,.service-card h3,.feature-card h3,.social-card h3{color:#F5F0FC}.social-symbol{background:linear-gradient(145deg,#B78CFF,#7041C9);box-shadow:0 10px 28px rgba(139,92,246,.2)}.social-card .arrow{color:#D4FF65}
+.page-hero{background:radial-gradient(ellipse at 85% 15%,rgba(183,140,255,.13),transparent 40%),#111018}.contact-panel{background:linear-gradient(145deg,#1A1722,#100F15)}.field label{color:#C9C1D5}.field input,.field textarea,.field select{background:#0D0C12;border:1px solid rgba(183,140,255,.2);color:#F7F5FC}.field input::placeholder,.field textarea::placeholder{color:#777184}.field input:focus,.field textarea:focus,.field select:focus{border-color:#B78CFF;box-shadow:0 0 0 4px rgba(183,140,255,.1)}
+footer{background:#07070A;border-top:1px solid rgba(183,140,255,.16);color:#9891A5}footer b{color:#D4FF65}.admin-wrap{background:#0D0C12}.admin-login p,.admin-login h2,.admin-box h2{color:#F5F0FC}.tab{background:#15131B;border-color:var(--line);color:#B9B3C5}.tab.active{background:#7545D6;color:#fff;border-color:#B78CFF}.admin-item{border-color:var(--line);background:rgba(7,7,10,.4)}.admin-item b{color:#F5F0FC}.mini-btn{background:#241B32;color:#D9C5FF;border-color:rgba(183,140,255,.24)}.mini-btn.danger{background:#321922;color:#FFB6C3;border-color:#713344}.notice{color:#AAA4B8}.toast{background:#20192A;border:1px solid rgba(183,140,255,.28)}.page{background:#09090D}.page-title span[style],h1 span[style]{color:#B78CFF!important}
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card{background:linear-gradient(145deg,#1A1722,#100F15);border-color:rgba(183,140,255,.17)}.project-card:hover{border-color:rgba(212,255,101,.4)}.project-copy p{color:#AAA4B8}.project-type{color:#D4FF65}details summary{cursor:pointer;color:#F7F5FC}details[open] summary{color:#D4FF65}
+:focus-visible{outline:2px solid #D4FF65;outline-offset:3px}button,a{-webkit-tap-highlight-color:transparent}img{max-width:100%;height:auto}
+@media(max-width:900px){.navlinks{gap:14px}.info-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){nav{height:68px}.navlinks{top:68px;background:#0D0C12;border-bottom:1px solid var(--line)}.hero{min-height:650px}.hero-content{padding:72px 0}.hero h1{letter-spacing:-2px}.hero-actions .btn{width:100%;justify-content:center}.section{padding:76px 0}.info-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.info-card{padding:17px}.service-grid,.social-grid,.two-col,.project-grid{grid-template-columns:1fr}.project-art{height:180px}.contact-panel{padding:22px}footer{justify-content:center;text-align:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"FLEXER",
+  "description":"Independent digital development brand creating websites, applications, bots, API integrations and automation.",
+  "sameAs":["https://t.me/DEV_FLECER","https://whatsapp.com/channel/0029Vb8jfdnHVvTeWMzO0o2u"],
+  "knowsAbout":["Website development","Web applications","Telegram bot development","WhatsApp automation","API integrations","Workflow automation"]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="loader" id="loader"><div class="loader-mark">FLEXER</div></div>
+<nav>
+  <a class="logo" href="#home" onclick="go('home')"><span style="color:var(--purple)">FLEXER</span><span style="color:var(--ink)">.</span></a>
+  <button class="menu" onclick="toggleMenu()" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <div class="navlinks" id="navlinks">
+    <a href="#home" data-page="home" onclick="go('home')">Home</a>
+    <a href="#about" data-page="about" onclick="go('about')">About</a>
+    <a href="#projects" data-page="projects" onclick="go('projects')">Projects</a>
+    <a href="#plans" data-page="plans" onclick="go('plans')">Plans</a>
+    <a href="#expertise" data-page="expertise" onclick="go('expertise')">Skills</a>
+    <a href="#tools" data-page="tools" onclick="go('tools')">Tools</a>
+    <a href="#gallery" data-page="gallery" onclick="go('gallery')">Gallery</a>
+    <a href="#reviews" data-page="reviews" onclick="go('reviews')">Reviews</a>
+    <a href="#faq" data-page="faq" onclick="go('faq')">FAQ</a>
+    <a href="#connect" data-page="connect" onclick="go('connect')">Contact</a>
+  </div>
+</nav>
+
+<main id="main-content">
+<section class="page active" id="home">
+  <div class="hero"><div class="container"><div class="hero-content">
+    <div class="eyebrow"><span class="dot"></span> INDEPENDENT DEVELOPER</div>
+    <h1>HELLO, I'M <span>FLEXER.</span></h1>
+    <h2 style="font:700 clamp(18px,3vw,27px) 'Space Grotesk';letter-spacing:1px">DIGITAL, BUILT DIFFERENTLY.</h2>
+    <p>I turn ideas into polished digital products — from modern websites and web apps to Telegram bots, WhatsApp automation and API-powered solutions.</p>
+    <div class="hero-actions"><button class="btn" onclick="go('expertise')">EXPLORE MY EXPERTISE ↗</button><button class="btn btn-outline" onclick="go('connect')">GET IN TOUCH</button><button class="btn btn-share" onclick="shareFlexer()" type="button">SHARE FLEXER ↗</button></div>
+    <div class="hero-note">THOUGHTFUL DESIGN  ·  CLEAN DEVELOPMENT  ·  REAL-WORLD FUNCTION</div>
+  </div></div></div>
+  <div class="section"><div class="container"><div class="section-head"><div class="kicker">A LITTLE INTRODUCTION</div><h2>Built with purpose.<br><span style="color:var(--purple)">Made to stand out.</span></h2><p>A focused approach to digital products: clear design, useful features and thoughtful details.</p></div><div class="info-grid" id="homeInfo"></div></div></div>
+  <div class="section soft"><div class="container"><div class="section-head"><div class="kicker">LET'S CONNECT</div><h2>One click away.</h2><p>Follow the official channel or contact FLEXER directly on Telegram.</p></div><div class="social-grid" id="homeSocial"></div></div></div>
+</section>
+
+<section class="page" id="about">
+  <div class="page-hero"><div class="container"><div class="kicker">THE PERSON BEHIND FLEXER</div><h1 class="page-title">ABOUT <span style="color:var(--purple)">FLEXER</span></h1><p class="lead">FLEXER is an independent digital development brand focused on useful, modern and engaging online experiences.</p></div></div>
+  <div class="content-area"><div class="container"><div class="section-head"><div class="kicker">DEVELOPER PROFILE</div><h2>Developer information</h2></div><div class="info-grid" id="aboutInfo"></div><div class="two-col" style="margin-top:28px"><div class="feature-card"><div class="info-icon">✦</div><h3>My approach</h3><p>I bring together thoughtful design, practical functionality and modern development to turn ideas into digital products.</p></div><div class="feature-card"><div class="info-icon">⌘</div><h3>My focus</h3><p>Websites, bots, applications, integrations and custom digital solutions — built around the needs of each project.</p></div></div></div></div>
+</section>
+
+<section class="page" id="projects">
+ <div class="page-hero"><div class="container"><div class="kicker">SELECTED WORK</div><h1 class="page-title">MY <span style="color:var(--purple)">PROJECTS</span></h1><p class="lead">A look at digital products being shaped under the FLEXER brand. Project stages are labelled clearly — no invented client work or results.</p></div></div>
+ <div class="content-area"><div class="container"><div class="project-grid"><article class="project-card"><div class="project-art art-music"><span class="project-mark">FM</span><span class="project-tag">IN DEVELOPMENT</span></div><div class="project-copy"><div class="kicker">DIGITAL MUSIC EXPERIENCE</div><h3>FLEXER MUSIC</h3><p>A music-focused web experience exploring discovery, playback and personal playlists.</p><span class="project-type">Web app · Product concept</span></div></article><article class="project-card"><div class="project-art art-numbers"><span class="project-mark">FN</span><span class="project-tag">IN DEVELOPMENT</span></div><div class="project-copy"><div class="kicker">MESSAGING TOOL</div><h3>FLEXER FREE NUMBERS</h3><p>A web platform concept for browsing temporary number services and message workflows.</p><span class="project-type">Web platform · Product concept</span></div></article></div></div></div>
+</section>
+<section class="page" id="plans">
+ <div class="page-hero"><div class="container"><div class="kicker">WORK WITH FLEXER</div><h1 class="page-title">PROJECT <span style="color:var(--purple)">PLANS</span></h1><p class="lead">Every project has different requirements. Share your idea to discuss a suitable development approach.</p></div></div>
+ <div class="content-area"><div class="container"><div class="two-col"><div class="feature-card"><div class="info-icon">✦</div><h3>Custom Development</h3><p>Websites, bots, applications and tailored digital systems based on your project requirements.</p><button class="btn" onclick="go('connect')">DISCUSS A PROJECT ↗</button></div><div class="feature-card"><div class="info-icon">⌁</div><h3>Project Consultation</h3><p>Explain what you want to build and connect with FLEXER to discuss the next steps.</p><button class="btn btn-outline" onclick="go('connect')">CONTACT FLEXER</button></div></div></div></div>
+</section>
+<section class="page" id="expertise">
+  <div class="page-hero"><div class="container"><div class="kicker">WHAT I CAN CREATE</div><h1 class="page-title">MY DEVELOPMENT <span style="color:var(--purple)">EXPERTISE</span></h1><p class="lead">From automation to complete digital products, explore the development services offered by FLEXER.</p></div></div>
+  <div class="content-area"><div class="container"><div class="service-grid" id="serviceGrid"></div></div></div>
+</section>
+
+<section class="page" id="tools">
+ <div class="page-hero"><div class="container"><div class="kicker">DIGITAL RESOURCES</div><h1 class="page-title">MY <span style="color:var(--purple)">TOOLS</span></h1><p class="lead">A curated collection of useful development resources. Only verified tools will be published here.</p></div></div>
+ <div class="content-area"><div class="container"><div class="feature-card" style="text-align:center;max-width:760px;margin:auto"><div class="info-icon" style="margin:0 auto 18px">⚙</div><h3>Toolkits are being prepared</h3><p>Only working and verified tool links should be added here. This page is ready for future toolkit expansion.</p></div></div></div>
+</section>
+<section class="page" id="gallery">
+ <div class="page-hero"><div class="container"><div class="kicker">FLEXER SHOWCASE</div><h1 class="page-title">VISUAL <span style="color:var(--purple)">GALLERY</span></h1><p class="lead">A visual direction built around bold typography, precise layouts and a distinctive digital identity.</p></div></div>
+ <div class="content-area"><div class="container"><div class="service-grid"><div class="feature-card"><div class="info-icon">◈</div><h3>Interface Concepts</h3><p>Abstract, image-free design presentations.</p></div><div class="feature-card"><div class="info-icon">✧</div><h3>Brand Experiments</h3><p>Typography, gradients and visual identity studies.</p></div><div class="feature-card"><div class="info-icon">⌘</div><h3>Digital Builds</h3><p>Selected product and interface highlights.</p></div></div></div></div>
+</section>
+<section class="page" id="reviews">
+ <div class="page-hero"><div class="container"><div class="kicker">COMMUNITY FEEDBACK</div><h1 class="page-title">USER <span style="color:var(--purple)">REVIEWS</span></h1><p class="lead">Have you worked with FLEXER? Share honest feedback about your experience.</p></div></div>
+ <div class="content-area"><div class="container"><div class="contact-panel"><h3>Leave feedback</h3><div class="field"><label>YOUR NAME</label><input id="reviewName" placeholder="Your name"></div><div class="field"><label>RATING</label><select id="reviewRating"><option value="5">5 — Excellent</option><option value="4">4 — Very good</option><option value="3">3 — Good</option><option value="2">2 — Fair</option><option value="1">1 — Poor</option></select></div><div class="field"><label>YOUR REVIEW</label><textarea id="reviewText" placeholder="Write your feedback"></textarea></div><button class="btn" onclick="submitReview()">SUBMIT REVIEW</button><div class="notice">Demo mode: reviews are stored only in this browser. Connect a secure backend and moderation before accepting public reviews.</div><div id="reviewList" class="admin-list"></div></div></div></div>
+</section>
+<section class="page" id="faq">
+ <div class="page-hero"><div class="container"><div class="kicker">HELP & INFORMATION</div><h1 class="page-title">FREQUENTLY ASKED <span style="color:var(--purple)">QUESTIONS</span></h1><p class="lead">Quick answers about FLEXER and the development services.</p></div></div>
+ <div class="content-area"><div class="container" style="max-width:820px">
+  <details class="feature-card" style="margin-bottom:12px"><summary><b>What is FLEXER?</b></summary><p>FLEXER is an independent digital development brand creating websites, bots, applications and tailored digital solutions. Explore the services, current builds and official contact channels across this website.</p></details>
+  <details class="feature-card" style="margin-bottom:12px"><summary><b>What does FLEXER develop?</b></summary><p>Websites, Telegram bots, WhatsApp bots, applications, integrations and custom digital solutions.</p></details>
+  <details class="feature-card" style="margin-bottom:12px"><summary><b>How can I contact FLEXER?</b></summary><p>Use the official WhatsApp Channel or Telegram Contact buttons on the Contact page.</p></details>
+  <details class="feature-card" style="margin-bottom:12px"><summary><b>Can I request a custom project?</b></summary><p>Yes. Share your goals, required features and preferred timeline through an official contact channel. Each project is discussed according to its scope.</p></details>
+  <details class="feature-card" style="margin-bottom:12px"><summary><b>Does FLEXER work with APIs and automation?</b></summary><p>Yes. API integrations, workflow automation and bot experiences are part of the services FLEXER offers.</p></details>
+  <details class="feature-card" style="margin-bottom:12px"><summary><b>How do I get a quote?</b></summary><p>Send a short description of your idea, the features you need and any examples you like. FLEXER can then discuss the project requirements with you.</p></details>
+ </div></div>
+</section>
+<section class="page" id="connect">
+  <div class="page-hero"><div class="container"><div class="kicker">START A CONVERSATION</div><h1 class="page-title">LET'S <span style="color:var(--purple)">CONNECT.</span></h1><p class="lead">Have an idea or a project in mind? Reach out through the official FLEXER channels.</p></div></div>
+  <div class="content-area"><div class="container"><div class="social-grid" id="connectSocial"></div></div></div>
+</section>
+
+<section class="page" id="admin">
+ <div class="admin-wrap"><div class="container">
+  <div class="admin-login" id="loginBox"><div class="kicker">PRIVATE AREA</div><h2>Admin access</h2><p>This standalone HTML version has no secure server-side admin authentication. Connect a backend before enabling public admin access.</p>
+   <div class="field"><label>USERNAME</label><input id="adminUser" autocomplete="username" placeholder="Enter username"></div>
+   <div class="field"><label>PASSWORD</label><input id="adminPass" type="password" autocomplete="current-password" placeholder="Enter password"></div>
+   <button class="btn" style="width:100%" onclick="login()">SIGN IN TO DASHBOARD ↗</button>
+   <div class="notice">Admin sign-in is disabled in this standalone build for security. Do not publish client-side passwords.</div>
+  </div>
+  <div class="admin-panel" id="adminPanel">
+   <div class="admin-top"><div><div class="kicker">FLEXER CONTROL CENTRE</div><h2 style="font:700 32px 'Space Grotesk';margin:8px 0">Dashboard</h2></div><button class="btn btn-outline" onclick="logout()">LOG OUT</button></div>
+   <div class="admin-tabs"><button class="tab active" onclick="adminTab('social',this)">Social buttons</button><button class="tab" onclick="adminTab('profile',this)">Profile details</button><button class="tab" onclick="adminTab('services',this)">Expertise cards</button></div>
+   <div class="admin-content" id="adminContent"></div>
+  </div>
+ </div></div>
+</section>
+</main>
+<footer><div><b>FLEXER</b><div style="margin-top:7px">Independent Developer · Digital Creator</div></div><div>Designed &amp; Developed by FLEXER.<br>© 2026 FLEXER. All Rights Reserved.</div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const DEFAULT_SOCIAL=[
+ {id:1,title:"WHATSAPP CHANNEL",label:"JOIN WHATSAPP CHANNEL",url:"https://whatsapp.com/channel/0029Vb8jfdnHVvTeWMzO0o2u",icon:"◉",description:"Follow the official FLEXER channel for updates."},
+ {id:2,title:"TELEGRAM CONTACT",label:"CONTACT ON TELEGRAM",url:"https://t.me/DEV_FLECER",icon:"➤",description:"Get in touch with FLEXER directly on Telegram."}
+];
+const DEFAULT_PROFILE=[["BRAND","FLEXER","✦"],["FOCUS","WEB & APP DEVELOPMENT","⌘"],["SPECIALITY","BOTS & AUTOMATION","⚙"],["APPROACH","DESIGN-LED BUILDING","◇"],["WORK TYPE","CUSTOM DIGITAL SOLUTIONS","↗"]];
+const DEFAULT_SERVICES=[
+ ["Telegram Bot Development","Create custom Telegram bots for communities, workflows and digital services.","➤"],
+ ["WhatsApp Bot Development","Build WhatsApp automation and customised bot experiences.","◉"],
+ ["Website Development","Design and develop modern, responsive websites for different needs.","⌘"],
+ ["Android Application Development","Create practical Android applications and mobile experiences.","▣"],
+ ["Custom Applications","Develop tailored applications around specific ideas and requirements.","✧"],
+ ["Web Applications","Build interactive browser-based products and tools.","▤"],
+ ["API Integration","Connect services and build useful integrations between platforms.","⌁"],
+ ["Automation Systems","Simplify repetitive digital workflows with custom automation.","⚙"],
+ ["Custom Digital Solutions","Turn unique concepts into polished, working digital solutions.","✦"]
+];
+const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))||fallback}catch{return fallback}};
+let social=read("flexer_social",DEFAULT_SOCIAL), profile=read("flexer_profile",DEFAULT_PROFILE), services=read("flexer_services",DEFAULT_SERVICES);
+// Migrate older demo profile data and remove personal fields from the public profile.
+if(profile.some(item=>["AGE","REGION","CITY"].includes(String(item[0]).toUpperCase()))){profile=DEFAULT_PROFILE;try{localStorage.setItem("flexer_profile",JSON.stringify(profile))}catch(e){}}
+function save(){try{localStorage.setItem("flexer_social",JSON.stringify(social));localStorage.setItem("flexer_profile",JSON.stringify(profile));localStorage.setItem("flexer_services",JSON.stringify(services));}catch(e){toast("Browser storage is unavailable. Changes may not be saved.")}}
+function safe(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function infoHTML(){return profile.map(([k,v,ic])=>`<div class="info-card"><div class="info-icon">${safe(ic)}</div><small>${safe(k)}</small><strong>${safe(v)}</strong></div>`).join("")}
+function socialHTML(){return social.map(s=>`<a class="social-card" href="${safe(s.url)}" target="_blank" rel="noopener noreferrer"><div class="social-symbol">${safe(s.icon||"↗")}</div><div><h3>${safe(s.title)}</h3><p>${safe(s.description||s.label)}</p></div><span class="arrow">↗</span></a>`).join("")}
+function renderPublic(){document.getElementById("homeInfo").innerHTML=infoHTML();document.getElementById("aboutInfo").innerHTML=infoHTML();document.getElementById("homeSocial").innerHTML=socialHTML();document.getElementById("connectSocial").innerHTML=socialHTML();document.getElementById("serviceGrid").innerHTML=services.map(s=>`<article class="service-card"><div class="info-icon">${safe(s[2])}</div><h3>${safe(s[0])}</h3><p>${safe(s[1])}</p></article>`).join("");}
+function go(id){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll(".navlinks a").forEach(a=>a.classList.toggle("active",a.dataset.page===id));document.getElementById("navlinks").classList.remove("open");history.replaceState(null,"","#"+id);window.scrollTo({top:0,behavior:"smooth"});if(id==="admin")showAdminState();}
+function toggleMenu(){const links=document.getElementById("navlinks"),btn=document.querySelector(".menu"),open=links.classList.toggle("open");btn.setAttribute("aria-expanded",String(open));btn.setAttribute("aria-label",open?"Close navigation":"Open navigation")}
+async function shareFlexer(){const data={title:"FLEXER — Digital Development",text:"Discover FLEXER — websites, apps, bots and digital solutions built with purpose.",url:location.href};try{if(navigator.share){await navigator.share(data)}else if(navigator.clipboard){await navigator.clipboard.writeText(location.href);toast("FLEXER link copied — share it with your friends!")}else{toast("Copy this page link from your browser to share FLEXER.")}}catch(e){if(e&&e.name!=="AbortError")toast("Unable to share right now. Please copy the page link.")}}
+function toast(t){let el=document.getElementById("toast");el.textContent=t;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2600)}
+function login(){toast("Admin access is disabled in this standalone demo. Connect secure server-side authentication before enabling it.")}
+function logout(){sessionStorage.removeItem("flexer_admin");showAdminState();toast("You have been logged out.")}
+function showAdminState(){sessionStorage.removeItem("flexer_admin");document.getElementById("loginBox").style.display="block";document.getElementById("adminPanel").style.display="none"}
+function adminTab(which,btn){document.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));btn.classList.add("active");renderAdmin(which)}
+function renderAdmin(which){
+ let c=document.getElementById("adminContent");
+ if(which==="social"){c.innerHTML=`<h3>Manage social contact buttons</h3><p class="notice">Create, edit, delete and change the destination links for public contact buttons.</p><div class="admin-row"><div class="field"><label>BUTTON TITLE</label><input id="sTitle" placeholder="e.g. INSTAGRAM CONTACT"></div><div class="field"><label>BUTTON LABEL</label><input id="sLabel" placeholder="e.g. FOLLOW ON INSTAGRAM"></div><div class="field"><label>DESTINATION URL</label><input id="sUrl" placeholder="https://..."></div><div class="field"><label>ICON / SYMBOL</label><input id="sIcon" placeholder="↗"></div></div><div class="field"><label>SHORT DESCRIPTION</label><input id="sDesc" placeholder="A short description"></div><input type="hidden" id="sId"><button class="btn" onclick="saveSocial()">SAVE SOCIAL BUTTON</button><button class="btn btn-outline" onclick="clearSocialForm()">CLEAR</button><div class="admin-list">${social.map(s=>`<div class="admin-item"><div><b>${safe(s.title)}</b><small>${safe(s.url)}</small></div><div><button class="mini-btn" onclick="editSocial(${s.id})">EDIT</button> <button class="mini-btn danger" onclick="deleteSocial(${s.id})">DELETE</button></div></div>`).join("")||"No social buttons yet."}</div>`}
+ if(which==="profile"){c.innerHTML=`<h3>Edit developer information</h3><p class="notice">Update the profile details displayed on the Home and About pages.</p>${profile.map((v,i)=>`<div class="admin-row"><div class="field"><label>FIELD LABEL</label><input id="pkey${i}" value="${safe(v[0])}"></div><div class="field"><label>VALUE</label><input id="pval${i}" value="${safe(v[1])}"></div></div>`).join("")}<button class="btn" onclick="saveProfile()">SAVE PROFILE</button>`}
+ if(which==="services"){c.innerHTML=`<h3>Manage expertise cards</h3><p class="notice">Add or edit the services shown on the Expertise page.</p><div class="field"><label>SERVICE NAME</label><input id="vName" placeholder="Service title"></div><div class="field"><label>DESCRIPTION</label><textarea id="vDesc" placeholder="Describe this service"></textarea></div><div class="field"><label>ICON / SYMBOL</label><input id="vIcon" placeholder="✦"></div><input type="hidden" id="vIndex"><button class="btn" onclick="saveService()">SAVE SERVICE</button><div class="admin-list">${services.map((s,i)=>`<div class="admin-item"><div><b>${safe(s[0])}</b><small>${safe(s[1])}</small></div><div><button class="mini-btn" onclick="editService(${i})">EDIT</button> <button class="mini-btn danger" onclick="deleteService(${i})">DELETE</button></div></div>`).join("")}</div>`}
+}
+function clearSocialForm(){["sTitle","sLabel","sUrl","sIcon","sDesc","sId"].forEach(id=>document.getElementById(id).value="")}
+function saveSocial(){let title=document.getElementById("sTitle").value.trim(),url=document.getElementById("sUrl").value.trim();if(!title||!url){toast("Enter a button title and URL.");return}try{let parsed=new URL(url);if(!["http:","https:"].includes(parsed.protocol))throw 0}catch{toast("Please enter a valid http or https URL.");return}let id=document.getElementById("sId").value;let item={id:id?Number(id):Date.now(),title,label:document.getElementById("sLabel").value.trim()||title,url,icon:document.getElementById("sIcon").value.trim()||"↗",description:document.getElementById("sDesc").value.trim()};if(id)social=social.map(x=>x.id===Number(id)?item:x);else social.push(item);save();renderPublic();renderAdmin("social");toast("Social button saved.");}
+function editSocial(id){let s=social.find(x=>x.id===id);if(!s)return;document.getElementById("sTitle").value=s.title;document.getElementById("sLabel").value=s.label;document.getElementById("sUrl").value=s.url;document.getElementById("sIcon").value=s.icon;document.getElementById("sDesc").value=s.description;document.getElementById("sId").value=s.id;window.scrollTo({top:document.getElementById("adminContent").offsetTop-100,behavior:"smooth"})}
+function deleteSocial(id){if(confirm("Delete this social button?")){social=social.filter(s=>s.id!==id);save();renderPublic();renderAdmin("social");toast("Social button deleted.")}}
+function saveProfile(){profile=profile.map((v,i)=>[document.getElementById("pkey"+i).value,document.getElementById("pval"+i).value,v[2]]);save();renderPublic();toast("Profile information updated.")}
+function editService(i){let s=services[i];document.getElementById("vName").value=s[0];document.getElementById("vDesc").value=s[1];document.getElementById("vIcon").value=s[2];document.getElementById("vIndex").value=i}
+function saveService(){let n=document.getElementById("vName").value.trim(),d=document.getElementById("vDesc").value.trim(),ic=document.getElementById("vIcon").value.trim()||"✦";if(!n||!d){toast("Enter a service name and description.");return}let i=document.getElementById("vIndex").value;if(i!=="")services[Number(i)]=[n,d,ic];else services.push([n,d,ic]);save();renderPublic();renderAdmin("services");toast("Expertise card saved.")}
+function deleteService(i){if(confirm("Delete this expertise card?")){services.splice(i,1);save();renderPublic();renderAdmin("services");toast("Service deleted.")}}
+function renderReviews(){let el=document.getElementById("reviewList");if(!el)return;let list=read("flexer_reviews",[]);el.innerHTML=list.map(r=>`<div class="admin-item"><div><b>${safe(r.name)} · ${"★".repeat(Number(r.rating))}</b><small>${safe(r.body)} · ${safe(r.date)}</small></div></div>`).join("")||'<p class="notice">No reviews have been submitted yet.</p>'}
+function submitReview(){let name=document.getElementById("reviewName").value.trim(),rating=document.getElementById("reviewRating").value,body=document.getElementById("reviewText").value.trim();if(!name||!body){toast("Please add your name and review.");return}let list=read("flexer_reviews",[]);list.unshift({name,rating,body,date:new Date().toLocaleDateString("en-GB")});try{localStorage.setItem("flexer_reviews",JSON.stringify(list));}catch(e){toast("Browser storage is unavailable. Your review was not saved.");return}renderReviews();document.getElementById("reviewName").value="";document.getElementById("reviewText").value="";toast("Thank you for your feedback.")}
+window.addEventListener("load",()=>{renderPublic();renderReviews();setTimeout(()=>document.getElementById("loader").classList.add("hide"),450);let id=location.hash.slice(1);if(id&&document.getElementById(id))go(id)});
+</script>
+</body>
+</html>
